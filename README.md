@@ -12,6 +12,18 @@ Same code each time. Only the place of `func(tree->n)` changes.
 
 Example tree: 98 on top, 12 and 402 below it, 6 and 56 under 12, 256 and 512 under 402.
 
+## Height, depth and size
+
+Test tree: root 98. Its left child is 12, which has 54 on its right. Its right child is 128, which has 402 on its right.
+
+| Measure | File | Looks | Counts | Node 98 | Node 128 | Node 54 |
+|---|---|---|---|---|---|---|
+| Depth | 10-binary_tree_depth.c | up | steps to the root | 0 | 1 | 2 |
+| Height | 9-binary_tree_height.c | down | steps to the furthest leaf | 2 | 1 | 0 |
+| Size | 11-binary_tree_size.c | down | every node below, plus itself | 5 | 2 | 1 |
+
+All three return 0 when the tree is NULL.
+
 ## Tasks
 
 - 0-binary_tree_node.c: creates binary tree node.
@@ -25,3 +37,4 @@ Example tree: 98 on top, 12 and 402 below it, 6 and 56 under 12, 256 and 512 und
 - 8-binary_tree_postorder.c: goes through binary tree using post-order traversal.
 - 9-binary_tree_height.c: measures height of binary tree.
 - 10-binary_tree_depth.c: measures depth of node in binary tree.
+- 11-binary_tree_size.c: measures size of binary tree.
