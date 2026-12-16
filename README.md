@@ -57,3 +57,4 @@ All three return 0 when the tree is NULL.
 - 15-binary_tree_is_full.c: checks if binary tree is full.
 - 16-binary_tree_is_perfect.c: checks if binary tree is perfect.
 - 17-binary_tree_sibling.c: finds sibling of node.
+- 18-binary_tree_uncle.c: finds uncle of node.
