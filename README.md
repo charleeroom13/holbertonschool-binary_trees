@@ -5,3 +5,4 @@
 - 2-binary_tree_insert_right.c: inserts node as right-child of node.
 - 3-binary_tree_delete.c: deletes entire binary tree.
 - 4-binary_tree_is_leaf.c: checks if node is leaf.
+- 5-binary_tree_is_root.c: checks if node is root.
