@@ -7,3 +7,4 @@
 - 4-binary_tree_is_leaf.c: checks if node is leaf.
 - 5-binary_tree_is_root.c: checks if node is root.
 - 6-binary_tree_preorder.c: goes through binary tree using pre-order traversal.
+- 7-binary_tree_inorder.c: goes through binary tree using in-order traversal.
