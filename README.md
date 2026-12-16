@@ -24,3 +24,4 @@ Example tree: 98 on top, 12 and 402 below it, 6 and 56 under 12, 256 and 512 und
 - 7-binary_tree_inorder.c: goes through binary tree using in-order traversal.
 - 8-binary_tree_postorder.c: goes through binary tree using post-order traversal.
 - 9-binary_tree_height.c: measures height of binary tree.
+- 10-binary_tree_depth.c: measures depth of node in binary tree.
