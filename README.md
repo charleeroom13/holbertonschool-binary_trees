@@ -38,3 +38,4 @@ All three return 0 when the tree is NULL.
 - 9-binary_tree_height.c: measures height of binary tree.
 - 10-binary_tree_depth.c: measures depth of node in binary tree.
 - 11-binary_tree_size.c: measures size of binary tree.
+- 12-binary_tree_leaves.c: counts leaves in binary tree.
