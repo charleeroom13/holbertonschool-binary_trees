@@ -16,6 +16,5 @@ int binary_tree_is_leaf(const binary_tree_t *node)
 	if (node->left == NULL && node->right == NULL)
 		return (1);
 
-	/* it has at least one child, so it is not a leaf */
-	return (0);
+	return (0); /* it has at least one child, so it is not a leaf */
 }
