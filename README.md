@@ -24,6 +24,19 @@ Test tree: root 98. Its left child is 12, which has 54 on its right. Its right c
 
 All three return 0 when the tree is NULL.
 
+## Tree shapes
+
+| Shape | File | Rule | Returns | From the tests |
+|---|---|---|---|---|
+| Balance factor | 14-binary_tree_balance.c | left levels minus right levels | a number: positive, negative or 0 | 98 gives +2, 128 gives -1, 54 gives +0 |
+| Full | 15-binary_tree_is_full.c | every node has 0 or 2 children, never 1 | 1 or 0 | 12 gives 1, 128 gives 0, 98 gives 0 |
+| Perfect | 16-binary_tree_is_perfect.c | full, and every leaf on the same level | 1 or 0 | 7-node tree gives 1, one extra node under 402 gives 0 |
+
+All three return 0 when the tree is NULL.
+
+- Perfect is stricter than full. Every perfect tree is full, but not every full tree is perfect.
+- A tree is balanced when every node has a balance factor of -1, 0 or +1.
+
 ## Tasks
 
 - 0-binary_tree_node.c: creates binary tree node.
@@ -42,3 +55,4 @@ All three return 0 when the tree is NULL.
 - 13-binary_tree_nodes.c: counts nodes with at least 1 child in binary tree.
 - 14-binary_tree_balance.c: measures balance factor of binary tree.
 - 15-binary_tree_is_full.c: checks if binary tree is full.
+- 16-binary_tree_is_perfect.c: checks if binary tree is perfect.
