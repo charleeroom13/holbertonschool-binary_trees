@@ -40,3 +40,4 @@ All three return 0 when the tree is NULL.
 - 11-binary_tree_size.c: measures size of binary tree.
 - 12-binary_tree_leaves.c: counts leaves in binary tree.
 - 13-binary_tree_nodes.c: counts nodes with at least 1 child in binary tree.
+- 14-binary_tree_balance.c: measures balance factor of binary tree.
