@@ -1,3 +1,3 @@
-# C - Binary trees
+# C - Binary Trees
 
-- 0-binary_tree_node.c: creates binary tree node.
+## Description
